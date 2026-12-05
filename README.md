@@ -44,13 +44,13 @@ A generic SwiftUI before/after comparison slider that accepts any two views and 
    https://github.com/wnifirami/SwiftUIComparisonSlider.git
    ```
 
-3. Choose a dependency rule (use **Branch → `main`** until a version tag is published) and add the **ComparisonSlider** library to your app target.
+3. Select *Up to Next Major Version* from `1.0.0` and add the **ComparisonSlider** library to your app target.
 
 ### Package.swift
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/wnifirami/SwiftUIComparisonSlider.git", branch: "main")
+    .package(url: "https://github.com/wnifirami/SwiftUIComparisonSlider.git", from: "1.0.0")
 ],
 targets: [
     .target(
@@ -61,8 +61,6 @@ targets: [
     )
 ]
 ```
-
-Once a release is tagged, replace `branch: "main"` with `from: "<version>"`.
 
 ---
 
