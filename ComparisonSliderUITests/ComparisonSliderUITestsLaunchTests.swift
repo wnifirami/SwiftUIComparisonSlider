@@ -1,6 +1,6 @@
 import XCTest
 
-final class Comparison_SliderUITestsLaunchTests: XCTestCase {
+final class ComparisonSliderUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool { true }
 

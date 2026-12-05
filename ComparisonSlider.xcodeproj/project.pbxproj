@@ -12,21 +12,21 @@
 			containerPortal = EA7F16AE2FB625EF0098A16A /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = EA7F16B52FB625EF0098A16A;
-			remoteInfo = "Comparison Slider";
+			remoteInfo = "ComparisonSlider";
 		};
 		EA7F16CE2FB625EF0098A16A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = EA7F16AE2FB625EF0098A16A /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = EA7F16B52FB625EF0098A16A;
-			remoteInfo = "Comparison Slider";
+			remoteInfo = "ComparisonSlider";
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		EA7F16B62FB625EF0098A16A /* Comparison Slider.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Comparison Slider.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		EA7F16C32FB625EF0098A16A /* Comparison SliderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Comparison SliderTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		EA7F16CD2FB625EF0098A16A /* Comparison SliderUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Comparison SliderUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA7F16B62FB625EF0098A16A /* ComparisonSlider.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ComparisonSlider.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA7F16C32FB625EF0098A16A /* ComparisonSliderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ComparisonSliderTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA7F16CD2FB625EF0098A16A /* ComparisonSliderUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ComparisonSliderUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -35,9 +35,9 @@
 			path = Tests/ComparisonSliderTests;
 			sourceTree = "<group>";
 		};
-		EA7F16D02FB625EF0098A16A /* Comparison SliderUITests */ = {
+		EA7F16D02FB625EF0098A16A /* ComparisonSliderUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Comparison SliderUITests";
+			path = "ComparisonSliderUITests";
 			sourceTree = "<group>";
 		};
 		EA7F16E02FB625EF0098A16A /* Example */ = {
@@ -83,7 +83,7 @@
 				EA7F16E02FB625EF0098A16A /* Example */,
 				EA7F16E12FB625EF0098A16A /* Sources/ComparisonSlider */,
 				EA7F16C62FB625EF0098A16A /* Tests/ComparisonSliderTests */,
-				EA7F16D02FB625EF0098A16A /* Comparison SliderUITests */,
+				EA7F16D02FB625EF0098A16A /* ComparisonSliderUITests */,
 				EA7F16B72FB625EF0098A16A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -91,9 +91,9 @@
 		EA7F16B72FB625EF0098A16A /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				EA7F16B62FB625EF0098A16A /* Comparison Slider.app */,
-				EA7F16C32FB625EF0098A16A /* Comparison SliderTests.xctest */,
-				EA7F16CD2FB625EF0098A16A /* Comparison SliderUITests.xctest */,
+				EA7F16B62FB625EF0098A16A /* ComparisonSlider.app */,
+				EA7F16C32FB625EF0098A16A /* ComparisonSliderTests.xctest */,
+				EA7F16CD2FB625EF0098A16A /* ComparisonSliderUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -101,9 +101,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		EA7F16B52FB625EF0098A16A /* Comparison Slider */ = {
+		EA7F16B52FB625EF0098A16A /* ComparisonSlider */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EA7F16D72FB625EF0098A16A /* Build configuration list for PBXNativeTarget "Comparison Slider" */;
+			buildConfigurationList = EA7F16D72FB625EF0098A16A /* Build configuration list for PBXNativeTarget "ComparisonSlider" */;
 			buildPhases = (
 				EA7F16B22FB625EF0098A16A /* Sources */,
 				EA7F16B32FB625EF0098A16A /* Frameworks */,
@@ -117,16 +117,16 @@
 				EA7F16E02FB625EF0098A16A /* Example */,
 				EA7F16E12FB625EF0098A16A /* Sources/ComparisonSlider */,
 			);
-			name = "Comparison Slider";
+			name = "ComparisonSlider";
 			packageProductDependencies = (
 			);
-			productName = "Comparison Slider";
-			productReference = EA7F16B62FB625EF0098A16A /* Comparison Slider.app */;
+			productName = "ComparisonSlider";
+			productReference = EA7F16B62FB625EF0098A16A /* ComparisonSlider.app */;
 			productType = "com.apple.product-type.application";
 		};
 		EA7F16C22FB625EF0098A16A /* Tests/ComparisonSliderTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EA7F16DA2FB625EF0098A16A /* Build configuration list for PBXNativeTarget "Comparison SliderTests" */;
+			buildConfigurationList = EA7F16DA2FB625EF0098A16A /* Build configuration list for PBXNativeTarget "ComparisonSliderTests" */;
 			buildPhases = (
 				EA7F16BF2FB625EF0098A16A /* Sources */,
 				EA7F16C02FB625EF0098A16A /* Frameworks */,
@@ -140,16 +140,16 @@
 			fileSystemSynchronizedGroups = (
 				EA7F16C62FB625EF0098A16A /* Tests/ComparisonSliderTests */,
 			);
-			name = "Comparison SliderTests";
+			name = "ComparisonSliderTests";
 			packageProductDependencies = (
 			);
-			productName = "Comparison SliderTests";
-			productReference = EA7F16C32FB625EF0098A16A /* Comparison SliderTests.xctest */;
+			productName = "ComparisonSliderTests";
+			productReference = EA7F16C32FB625EF0098A16A /* ComparisonSliderTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		EA7F16CC2FB625EF0098A16A /* Comparison SliderUITests */ = {
+		EA7F16CC2FB625EF0098A16A /* ComparisonSliderUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EA7F16DD2FB625EF0098A16A /* Build configuration list for PBXNativeTarget "Comparison SliderUITests" */;
+			buildConfigurationList = EA7F16DD2FB625EF0098A16A /* Build configuration list for PBXNativeTarget "ComparisonSliderUITests" */;
 			buildPhases = (
 				EA7F16C92FB625EF0098A16A /* Sources */,
 				EA7F16CA2FB625EF0098A16A /* Frameworks */,
@@ -161,13 +161,13 @@
 				EA7F16CF2FB625EF0098A16A /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				EA7F16D02FB625EF0098A16A /* Comparison SliderUITests */,
+				EA7F16D02FB625EF0098A16A /* ComparisonSliderUITests */,
 			);
-			name = "Comparison SliderUITests";
+			name = "ComparisonSliderUITests";
 			packageProductDependencies = (
 			);
-			productName = "Comparison SliderUITests";
-			productReference = EA7F16CD2FB625EF0098A16A /* Comparison SliderUITests.xctest */;
+			productName = "ComparisonSliderUITests";
+			productReference = EA7F16CD2FB625EF0098A16A /* ComparisonSliderUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -193,7 +193,7 @@
 					};
 				};
 			};
-			buildConfigurationList = EA7F16B12FB625EF0098A16A /* Build configuration list for PBXProject "Comparison Slider" */;
+			buildConfigurationList = EA7F16B12FB625EF0098A16A /* Build configuration list for PBXProject "ComparisonSlider" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -207,9 +207,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				EA7F16B52FB625EF0098A16A /* Comparison Slider */,
+				EA7F16B52FB625EF0098A16A /* ComparisonSlider */,
 				EA7F16C22FB625EF0098A16A /* Tests/ComparisonSliderTests */,
-				EA7F16CC2FB625EF0098A16A /* Comparison SliderUITests */,
+				EA7F16CC2FB625EF0098A16A /* ComparisonSliderUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -265,12 +265,12 @@
 /* Begin PBXTargetDependency section */
 		EA7F16C52FB625EF0098A16A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = EA7F16B52FB625EF0098A16A /* Comparison Slider */;
+			target = EA7F16B52FB625EF0098A16A /* ComparisonSlider */;
 			targetProxy = EA7F16C42FB625EF0098A16A /* PBXContainerItemProxy */;
 		};
 		EA7F16CF2FB625EF0098A16A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = EA7F16B52FB625EF0098A16A /* Comparison Slider */;
+			target = EA7F16B52FB625EF0098A16A /* ComparisonSlider */;
 			targetProxy = EA7F16CE2FB625EF0098A16A /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -476,7 +476,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Comparison Slider.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Comparison Slider";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ComparisonSlider.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ComparisonSlider";
 			};
 			name = Debug;
 		};
@@ -497,7 +497,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Comparison Slider.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Comparison Slider";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ComparisonSlider.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ComparisonSlider";
 			};
 			name = Release;
 		};
@@ -516,7 +516,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = "Comparison Slider";
+				TEST_TARGET_NAME = "ComparisonSlider";
 			};
 			name = Debug;
 		};
@@ -535,14 +535,14 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = "Comparison Slider";
+				TEST_TARGET_NAME = "ComparisonSlider";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		EA7F16B12FB625EF0098A16A /* Build configuration list for PBXProject "Comparison Slider" */ = {
+		EA7F16B12FB625EF0098A16A /* Build configuration list for PBXProject "ComparisonSlider" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EA7F16D52FB625EF0098A16A /* Debug */,
@@ -551,7 +551,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		EA7F16D72FB625EF0098A16A /* Build configuration list for PBXNativeTarget "Comparison Slider" */ = {
+		EA7F16D72FB625EF0098A16A /* Build configuration list for PBXNativeTarget "ComparisonSlider" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EA7F16D82FB625EF0098A16A /* Debug */,
@@ -560,7 +560,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		EA7F16DA2FB625EF0098A16A /* Build configuration list for PBXNativeTarget "Comparison SliderTests" */ = {
+		EA7F16DA2FB625EF0098A16A /* Build configuration list for PBXNativeTarget "ComparisonSliderTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EA7F16DB2FB625EF0098A16A /* Debug */,
@@ -569,7 +569,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		EA7F16DD2FB625EF0098A16A /* Build configuration list for PBXNativeTarget "Comparison SliderUITests" */ = {
+		EA7F16DD2FB625EF0098A16A /* Build configuration list for PBXNativeTarget "ComparisonSliderUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EA7F16DE2FB625EF0098A16A /* Debug */,

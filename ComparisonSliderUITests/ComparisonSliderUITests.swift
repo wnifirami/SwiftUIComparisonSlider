@@ -1,6 +1,6 @@
 import XCTest
 
-final class Comparison_SliderUITests: XCTestCase {
+final class ComparisonSliderUITests: XCTestCase {
 
     private var app: XCUIApplication!
 

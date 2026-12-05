@@ -188,7 +188,7 @@ ComparisonSliderView(splitFraction: $split, configuration: .brand) { ... } right
 ```
 SwiftUIComparisonSlider/
 ├── Package.swift                        ← product + module: ComparisonSlider
-├── Comparison Slider.xcodeproj          ← example app
+├── ComparisonSlider.xcodeproj           ← example app
 ├── Sources/ComparisonSlider/
 │   ├── ComparisonSliderView.swift
 │   ├── ComparisonSliderViewModel.swift
@@ -210,14 +210,14 @@ SwiftUIComparisonSlider/
 │   ├── ConfigurationPreset.swift
 │   └── ComparisonSliderConfiguration+Presets.swift
 ├── Tests/ComparisonSliderTests/         ← package unit tests
-└── Comparison SliderUITests/            ← Xcode-only UI tests
+└── ComparisonSliderUITests/             ← Xcode-only UI tests
 ```
 
 ---
 
 ## Running the example
 
-Open `Comparison Slider.xcodeproj` in Xcode 15+, select the **Comparison Slider** scheme, and run on an iOS simulator. The example app compiles `Sources/ComparisonSlider` directly (module name `ComparisonSlider`).
+Open `ComparisonSlider.xcodeproj` in Xcode 15+, select the **ComparisonSlider** scheme, and run on an iOS simulator. The example app compiles `Sources/ComparisonSlider` directly (module name `ComparisonSlider`).
 
 Run the package tests from the command line:
 
