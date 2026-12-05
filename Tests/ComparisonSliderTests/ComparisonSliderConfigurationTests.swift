@@ -1,5 +1,5 @@
 import XCTest
-@testable import Comparison_Slider
+@testable import ComparisonSlider
 
 @MainActor
 final class ComparisonSliderConfigurationTests: XCTestCase {

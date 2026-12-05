@@ -51,8 +51,10 @@ struct ConfigurationSheet: View {
                 if activePreset == preset {
                     Image(systemName: "checkmark")
                         .foregroundStyle(.tint)
+                        .accessibilityHidden(true)
                 }
             }
         }
+        .accessibilityAddTraits(activePreset == preset ? .isSelected : [])
     }
 }

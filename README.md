@@ -1,4 +1,4 @@
-# ComparisonSlider
+# SwiftUIComparisonSlider
 
 A generic SwiftUI before/after comparison slider that accepts any two views and exposes a fully configurable appearance system.
 
@@ -17,7 +17,7 @@ A generic SwiftUI before/after comparison slider that accepts any two views and 
 - **Generic views** — drop in any SwiftUI view as the left or right side
 - **Drag handle** — scales on press with spring animation; fully hideable
 - **Watermark labels** — fade in/out near the edges; text, font, and colors configurable
-- **Preset system** — ship built-in presets or define your own with a one-liner extension
+- **Preset system** — define reusable themes as `ComparisonSliderConfiguration` extensions
 - **Zero dependencies** — pure SwiftUI, no third-party packages
 
 ---
@@ -35,24 +35,34 @@ A generic SwiftUI before/after comparison slider that accepts any two views and 
 
 ## Installation
 
-### Swift Package Manager
+### Xcode
 
-**Xcode:** File → Add Package Dependencies, paste the URL below, select *Up to Next Major Version* from `1.0.0`.
+1. **File → Add Package Dependencies…**
+2. Paste the repository URL:
 
-```
-https://github.com/wnifirami/Comparison-Slider.git
-```
+   ```
+   https://github.com/wnifirami/SwiftUIComparisonSlider.git
+   ```
 
-**Package.swift:**
+3. Choose a dependency rule (use **Branch → `main`** until a version tag is published) and add the **ComparisonSlider** library to your app target.
+
+### Package.swift
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/wnifirami/Comparison-Slider.git", from: "1.0.0")
+    .package(url: "https://github.com/wnifirami/SwiftUIComparisonSlider.git", branch: "main")
 ],
 targets: [
-    .target(name: "YourApp", dependencies: ["ComparisonSlider"])
+    .target(
+        name: "YourApp",
+        dependencies: [
+            .product(name: "ComparisonSlider", package: "SwiftUIComparisonSlider")
+        ]
+    )
 ]
 ```
+
+Once a release is tagged, replace `branch: "main"` with `from: "<version>"`.
 
 ---
 
@@ -60,6 +70,7 @@ targets: [
 
 ```swift
 import SwiftUI
+import ComparisonSlider
 
 struct ContentView: View {
     @State private var splitFraction: CGFloat = 0.5
@@ -93,13 +104,9 @@ ComparisonSliderView(splitFraction: $split, configuration: config) { ... } right
 
 Configuration is a value type — assigning a new value updates the component live.
 
-### Built-in presets
+### Presets
 
-```swift
-ComparisonSliderView(splitFraction: $split, configuration: .ocean) { ... } rightView: { ... }
-ComparisonSliderView(splitFraction: $split, configuration: .sunset) { ... } rightView: { ... }
-ComparisonSliderView(splitFraction: $split, configuration: .minimal) { ... } rightView: { ... }
-```
+The library ships `ComparisonSliderConfiguration.default` only. Themes are plain configuration extensions — the example app defines `.ocean`, `.sunset`, and `.minimal` in `Example/ComparisonSliderConfiguration+Presets.swift`.
 
 ### Define your own preset
 
@@ -112,6 +119,8 @@ extension ComparisonSliderConfiguration {
         return config
     }
 }
+
+ComparisonSliderView(splitFraction: $split, configuration: .brand) { ... } rightView: { ... }
 ```
 
 ---
@@ -179,8 +188,9 @@ extension ComparisonSliderConfiguration {
 ## Project structure
 
 ```
-Comparison-Slider/
-├── Comparison Slider.xcodeproj
+SwiftUIComparisonSlider/
+├── Package.swift                        ← product + module: ComparisonSlider
+├── Comparison Slider.xcodeproj          ← example app
 ├── Sources/ComparisonSlider/
 │   ├── ComparisonSliderView.swift
 │   ├── ComparisonSliderViewModel.swift
@@ -201,15 +211,22 @@ Comparison-Slider/
 │   ├── ConfigurationSheet.swift
 │   ├── ConfigurationPreset.swift
 │   └── ComparisonSliderConfiguration+Presets.swift
-├── Comparison SliderTests/
-└── Comparison SliderUITests/
+├── Tests/ComparisonSliderTests/         ← package unit tests
+└── Comparison SliderUITests/            ← Xcode-only UI tests
 ```
 
 ---
 
 ## Running the example
 
-Open `Comparison Slider.xcodeproj` in Xcode 15+, select the **Comparison Slider** scheme, and run on an iOS 17+ simulator.
+Open `Comparison Slider.xcodeproj` in Xcode 15+, select the **Comparison Slider** scheme, and run on an iOS simulator. The example app compiles `Sources/ComparisonSlider` directly (module name `ComparisonSlider`).
+
+Run the package tests from the command line:
+
+```bash
+swift build
+swift test
+```
 
 ---
 

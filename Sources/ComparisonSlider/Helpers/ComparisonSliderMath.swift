@@ -6,7 +6,8 @@ enum ComparisonSliderMath {
     }
 
     static func splitFraction(dragX: CGFloat, containerWidth: CGFloat) -> CGFloat {
-        clampedFraction(dragX / max(containerWidth, 1))
+        guard containerWidth > 0 else { return 0 }
+        return clampedFraction(dragX / containerWidth)
     }
 
     static func handleCenterX(fraction: CGFloat, containerWidth: CGFloat) -> CGFloat {

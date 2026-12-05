@@ -47,7 +47,7 @@ final class Comparison_SliderUITests: XCTestCase {
         app.buttons["Theme"].tap()
         let toggle = app.switches["Handle"]
         _ = toggle.waitForExistence(timeout: 2)
-        toggle.tap()
+        tapSwitchControl(toggle)
         XCTAssertEqual(toggle.value as? String, "0")
     }
 
@@ -55,8 +55,16 @@ final class Comparison_SliderUITests: XCTestCase {
 
     func testSelectingOceanPresetShowsCheckmark() {
         app.buttons["Theme"].tap()
-        _ = app.navigationBars["Configuration"].waitForExistence(timeout: 2)
-        app.staticTexts["Ocean"].tap()
-        XCTAssertTrue(app.images["checkmark"].exists)
+        let ocean = app.buttons["Ocean"]
+        _ = ocean.waitForExistence(timeout: 2)
+        ocean.tap()
+        XCTAssertTrue(ocean.isSelected)
+    }
+
+    // MARK: - Helpers
+
+    // Tapping a Toggle's centre hits its label, which does not flip the switch on iOS 26.
+    private func tapSwitchControl(_ toggle: XCUIElement) {
+        toggle.coordinate(withNormalizedOffset: CGVector(dx: 0.95, dy: 0.5)).tap()
     }
 }

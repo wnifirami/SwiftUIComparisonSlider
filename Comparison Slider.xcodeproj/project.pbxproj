@@ -30,9 +30,9 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		EA7F16C62FB625EF0098A16A /* Comparison SliderTests */ = {
+		EA7F16C62FB625EF0098A16A /* Tests/ComparisonSliderTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Comparison SliderTests";
+			path = Tests/ComparisonSliderTests;
 			sourceTree = "<group>";
 		};
 		EA7F16D02FB625EF0098A16A /* Comparison SliderUITests */ = {
@@ -82,7 +82,7 @@
 			children = (
 				EA7F16E02FB625EF0098A16A /* Example */,
 				EA7F16E12FB625EF0098A16A /* Sources/ComparisonSlider */,
-				EA7F16C62FB625EF0098A16A /* Comparison SliderTests */,
+				EA7F16C62FB625EF0098A16A /* Tests/ComparisonSliderTests */,
 				EA7F16D02FB625EF0098A16A /* Comparison SliderUITests */,
 				EA7F16B72FB625EF0098A16A /* Products */,
 			);
@@ -124,7 +124,7 @@
 			productReference = EA7F16B62FB625EF0098A16A /* Comparison Slider.app */;
 			productType = "com.apple.product-type.application";
 		};
-		EA7F16C22FB625EF0098A16A /* Comparison SliderTests */ = {
+		EA7F16C22FB625EF0098A16A /* Tests/ComparisonSliderTests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = EA7F16DA2FB625EF0098A16A /* Build configuration list for PBXNativeTarget "Comparison SliderTests" */;
 			buildPhases = (
@@ -138,7 +138,7 @@
 				EA7F16C52FB625EF0098A16A /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				EA7F16C62FB625EF0098A16A /* Comparison SliderTests */,
+				EA7F16C62FB625EF0098A16A /* Tests/ComparisonSliderTests */,
 			);
 			name = "Comparison SliderTests";
 			packageProductDependencies = (
@@ -208,7 +208,7 @@
 			projectRoot = "";
 			targets = (
 				EA7F16B52FB625EF0098A16A /* Comparison Slider */,
-				EA7F16C22FB625EF0098A16A /* Comparison SliderTests */,
+				EA7F16C22FB625EF0098A16A /* Tests/ComparisonSliderTests */,
 				EA7F16CC2FB625EF0098A16A /* Comparison SliderUITests */,
 			);
 		};
@@ -415,6 +415,7 @@
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Rami.CustomizableSlider.Comparison-Slider";
+				PRODUCT_MODULE_NAME = ComparisonSlider;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -446,6 +447,7 @@
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Rami.CustomizableSlider.Comparison-Slider";
+				PRODUCT_MODULE_NAME = ComparisonSlider;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
